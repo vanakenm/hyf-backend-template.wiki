@@ -47,4 +47,10 @@ To test: go to http://localhost:5000/recipes - you should see a list of recipes
 
 To test: go to http://localhost:5173/ - you should see the home page. Clicking on "recipes" should show the recipes list
 
+## Create a new table
+
+Once you have your data model, you can create your tables. Only create what you need - you don't want to do everything upfront.
+
+This is something you did during the SQL weeks - don't hesitate to look at examples here: https://github.com/HackYourFutureBelgium/sql-database/blob/main/week3/sample-project/schema.sql - or even better, go back to the examples you have written yourselves!
+
 

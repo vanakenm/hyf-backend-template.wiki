@@ -4,13 +4,13 @@ Goal is to propose a set of how to here with practical informations you may need
 
 ## Technical Setup
 
-- Fork backend repository - https://github.com/vanakenm/hyf-backend-template (only one person needs to do this)
+- Create backend repository based on template: https://github.com/vanakenm/hyf-backend-template (only one person needs to do this)
   - Rename it with "your-project-name-backend" 
   - Give access in write to your team
   - Everyone clone it locally
     - git clone <repo-name>
 
-- Fork frontend repository - https://github.com/vanakenm/hyf-frontend-template (only one person needs to do this)
+- Create frontend repository based on template: https://github.com/vanakenm/hyf-frontend-template (only one person needs to do this)
   - Rename it with "your-project-name-frontend" 
   - Give access in write to your team
   - Everyone clone it locally

@@ -8,6 +8,10 @@ Example: Comics list page (based on Wouter's example for journeys, UX & user sto
 
 ![image](https://github.com/user-attachments/assets/1aa9758d-f6d9-4a4c-b7c5-d77a5e4a3383)
 
+> Design for mobile vs desktop
+> - pick one, stick to it
+> - your browser can simulate a phone
+
 ### Let's check the user stories 
 
 https://github.com/orgs/hedgefoxes/projects/7/views/1?pane=issue&itemId=76547352 

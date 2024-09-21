@@ -44,3 +44,38 @@ Create a vercel.json files at the root level of the project with this content:
 ````
 
 Note that if your code runs from another file than "index.js", you need to update accordingly.
+
+This tells Vercel how to build your project.
+
+Make sure to commit & push this.
+
+### Backend settings in Vercel
+
+- Click on "new project" on Vercel, go with "import GitHub project", select the repository there.
+- Select "Other" as framework
+
+Confirm, this should start a first build of your project. Once done, you can go to the url to test (using a route you know).
+
+### Environment variables
+
+Vercel does not use directly your .env file. This means you'll have to specify all environment variables directly. You can do that on the "Settings" tab.
+Take each line in your .env file and copy it there - or use the "import .env file" option.
+
+### Front End configuration
+
+We need a vercel file too
+
+````json
+{
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
+````
+
+As we have an "SPA" (Single Page Application), we want call to any url to be redirected to our index.html.
+
+Commit & push
